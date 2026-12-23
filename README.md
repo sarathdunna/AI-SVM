@@ -40,3 +40,7 @@ python SVM.py
 | `SVM Implementation for Pulsar Classification.pdf` | Write-up |
 
 **Tech:** Python, NumPy, CVXOPT, pandas, scikit-learn (data split and metrics only)
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
